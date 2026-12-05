@@ -1,5 +1,5 @@
 {
-  "name": "video-prompt-kit",
+  "name": "claude-video-prompt-kit",
   "version": "1.0.0",
   "private": true,
   "description": "Clone, open Claude Code, paste a prompt: the 83 prompts behind the Convia Video Prompt Library, with the skills to build them in Remotion.",

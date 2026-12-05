@@ -1,4 +1,4 @@
-# Video Prompt Kit
+# Claude Video Prompt Kit
 
 The 83 prompts behind the [Convia Video Prompt Library](https://conviapro.com/tools/video-prompts?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit), in a Remotion project that's ready for Claude Code. Every prompt made a real video you can watch first.
 
@@ -12,8 +12,8 @@ The 83 prompts behind the [Convia Video Prompt Library](https://conviapro.com/to
 You need Node 20+ and [Claude Code](https://claude.com/claude-code).
 
 ```bash
-git clone https://github.com/Convia-Studio/video-prompt-kit.git
-cd video-prompt-kit
+git clone https://github.com/Convia-Studio/claude-video-prompt-kit.git
+cd claude-video-prompt-kit
 npm install
 npm run setup     # installs Remotion's official skills (see THIRD_PARTY.md)
 npm run dev       # opens Remotion Studio with the Example video
@@ -62,4 +62,4 @@ Details, commits and licences are in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 [Convia](https://conviapro.com/?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit) turns each episode of your show into clips, posts, show notes and a campaign, and publishes them for you. Prefer the prompts as a download? [Get the pack by email](https://conviapro.com/tools/video-prompts?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit#prompt-pack-heading).
 
-Found a prompt that doesn't build? [Open an issue](https://github.com/Convia-Studio/video-prompt-kit/issues) with the prompt's name and what went wrong.
+Found a prompt that doesn't build? [Open an issue](https://github.com/Convia-Studio/claude-video-prompt-kit/issues) with the prompt's name and what went wrong.

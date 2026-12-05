@@ -1,4 +1,4 @@
-# video-prompt-kit
+# claude-video-prompt-kit
 
 A Remotion project for building the videos in `prompts/` with Claude Code.
 
