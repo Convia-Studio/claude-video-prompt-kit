@@ -19,8 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-This licence covers the code, prompts and docs written for this repository. The
-skills in .claude/skills/ that came from other repositories keep their own
-licences, in a LICENSE file inside each skill's folder; see THIRD_PARTY.md.
-Remotion itself has its own licence: https://www.remotion.dev/license

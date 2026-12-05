@@ -1,6 +1,6 @@
 # Third-party material
 
-Everything in this repo is MIT (see `LICENSE`) except what is listed here. Thank you to everyone below: these skills are a big part of why the prompts work.
+Everything in this repo is MIT (see `LICENSE`, © Convia Studio, Inc.) except what is listed here. Skills from other repositories keep their own licence, in a `LICENSE` file inside each skill folder. Thank you to everyone below: these skills are a big part of why the prompts work.
 
 ## Skills copied into `.claude/skills/`
 

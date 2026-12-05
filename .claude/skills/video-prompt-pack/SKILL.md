@@ -9,7 +9,7 @@ Every prompt in `prompts/prompts.json` (at the repo root) made a real video; the
 to it. `brand-sheet.md` (repo root) holds my show's name, colours, fonts and voice, and
 `src/brand.ts` holds the same values for code.
 
-<!-- Generated from the Convia public site (scripts/export-video-prompt-kit.mjs). Edit there. -->
+<!-- Generated from the Convia Video Prompt Library. In a pull request, describe changes to this file rather than editing it (see CLAUDE.md). -->
 
 ## Steps
 

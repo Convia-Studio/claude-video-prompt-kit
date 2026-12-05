@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      # Remotion packages must all stay on the same version.
+      remotion:
+        patterns: ["remotion", "@remotion/*"]
+      everything-else:
+        patterns: ["*"]
+        exclude-patterns: ["remotion", "@remotion/*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

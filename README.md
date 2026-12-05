@@ -15,9 +15,11 @@ You need Node 20+ and [Claude Code](https://claude.com/claude-code).
 git clone https://github.com/Convia-Studio/claude-video-prompt-kit.git
 cd claude-video-prompt-kit
 npm install
-npm run setup     # installs Remotion's official skills (see THIRD_PARTY.md)
+npm run setup     # installs Remotion's official skills from remotion-dev/skills (see THIRD_PARTY.md)
 npm run dev       # opens Remotion Studio with the Example video
 ```
+
+Skills run with the same permissions as Claude Code, so it's worth a skim of `.claude/skills/` (and `.agents/skills/` after setup) before you start; they're all Markdown.
 
 Then:
 
@@ -54,6 +56,7 @@ Details, commits and licences are in [THIRD_PARTY.md](THIRD_PARTY.md).
 ## Licences
 
 - This repo's code, prompts and docs: [MIT](LICENSE). Use the prompts for your own videos, commercial or not.
+- Sound effects in `public/sfx/` are CC0 (see [THIRD_PARTY.md](THIRD_PARTY.md)).
 - Copied skills keep their own MIT licences (see each folder and [THIRD_PARTY.md](THIRD_PARTY.md)).
 - **Remotion has its own licence.** It is free for individuals, small companies and non-profits; larger companies need a Remotion company licence. Check the current terms at [remotion.dev/license](https://www.remotion.dev/license) before you use it at work.
 - The videos in the library are Convia's own work, shown so you can see what each prompt makes. They aren't part of this repo.
