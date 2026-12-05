@@ -1,0 +1,44 @@
+{
+  "name": "video-prompt-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clone, open Claude Code, paste a prompt: the 83 prompts behind the Convia Video Prompt Library, with the skills to build them in Remotion.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "setup": "remotion skills add",
+    "dev": "remotion studio",
+    "render": "remotion render",
+    "still": "remotion still",
+    "lint": "eslint src && tsc",
+    "check": "tsc && remotion compositions"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/gsap": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/layout-utils": "4.0.547",
+    "@remotion/light-leaks": "4.0.547",
+    "@remotion/mac-cursors": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/motion-blur": "4.0.547",
+    "@remotion/noise": "4.0.547",
+    "@remotion/paths": "4.0.547",
+    "@remotion/rough-notation": "4.0.547",
+    "@remotion/rounded-text-box": "4.0.547",
+    "@remotion/shapes": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "gsap": "3.15.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.547",
+    "@types/react": "19.2.7",
+    "eslint": "9.39.5",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  }
+}

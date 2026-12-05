@@ -1,0 +1,728 @@
+slug,kind,title,set,seconds,shape,made_with,url,prompt
+brand-plate-flow,broll,Flowing light ribbons,Brand and abstract,8,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/brand-plate-flow?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: locked-off, a perfectly still frame for the full eight seconds; all motion comes from the subject. Subject: abstract, slow-flowing ribbons of soft light drift from lower left to upper right across a deep navy background, like silk in slow motion. The ribbons are luminous teal-cyan with occasional threads of soft violet and a faint warm amber glint where they overlap. Tiny dust-like particles float slowly through the depth of the frame. Scene: pure abstract space with no objects and no horizon, and calm, empty dark space in the centre of frame where a headline could sit later. Lens: shallow depth of field, ribbons nearest the camera melt into soft bokeh. Light: the ribbons are the only light source, glowing gently with a subtle bloom. Mood: calm, premium, a modern technology brand, unhurried. Style: high-end 3D motion design render, smooth and clean, no grain. Temporal: very slow continuous motion with no cuts, ending in a similar state to how it begins so it can loop. Audio: a low, soft ambient drone with no melody."
+mic-macro-tall,broll,Microphone rack focus,Gear and studio,6,vertical,Veo 3.1,https://conviapro.com/tools/video-prompts/mic-macro-tall?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: an extreme close-up with a slow rack focus across the full six seconds, starting on the soft background and pulling focus onto the metal grille of a broadcast podcast microphone on a boom arm. Subject: the microphone hangs still; halfway through, a small round teal-cyan indicator light on its base blinks on and stays lit. Scene: a dark home studio, deep navy acoustic foam behind, a few warm amber practical lights far in the background turning into large soft bokeh circles. Lens: 100mm macro, very shallow depth of field, the mesh texture razor sharp once focus lands. Light: a hard rim light from behind on camera right picks out the mesh and the chrome edges; the indicator adds a faint teal glow to the metal. Mood: anticipation, the quiet moment just before a recording starts. Style: photorealistic product cinematography, rich contrast. Audio: the faint hum of a quiet room, a soft click as the light comes on, then a single gentle breath in, as if someone is about to speak."
+phone-clips-tall,broll,Scrolling short clips,Listeners,6,vertical,Veo 3.1,https://conviapro.com/tools/video-prompts/phone-clips-tall?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: a close-up that makes a slow, steady dolly push-in toward a smartphone held in one hand across the full six seconds. Subject: a person's hand holds a phone upright and flicks a thumb upward to scroll through vertical short videos; each swipe brings a new bright, colourful frame, but the screen shows only a soft blurred glow of shifting colour, with no interface, no text and no recognisable app. Scene: a cosy couch at dusk, a knit blanket, an out-of-focus living room behind with a warm amber lamp and a faint teal glow from a television. Lens: 50mm close-up, very shallow depth of field, focus on the thumb and the edge of the phone. Light: the screen lights the hand with changing colour, warm lamp fill from behind. Mood: casual and familiar, the everyday habit of scrolling short clips. Style: photorealistic lifestyle commercial. Audio: soft thumb swipes on glass and quiet room tone."
+studio-hosts-wide,broll,Two hosts mid-conversation,Hosts,8,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/studio-hosts-wide?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: a slow, steady truck left across the full eight seconds, gliding parallel to a low table, with a microphone stand in the foreground sliding past for parallax. Subject: two podcast hosts in their thirties recording a conversation in a small, well-designed studio; one leans forward mid-sentence and gestures with an open hand, the other laughs and nods. Both wear headphones and speak into broadcast microphones on boom arms. Scene: evening, deep navy acoustic panels on the back wall, a few plants, a warm amber floor lamp, a soft teal-cyan LED strip glowing along a shelf behind them. Lens: 35mm, shallow depth of field, background softly out of focus, round bokeh from the practical lights. Light: warm key from the lamp on camera left, cool teal rim light from the shelf, deep but not crushed shadows. Mood: relaxed, candid and premium, a real conversation caught mid-flow. Style: photorealistic documentary cinematography, natural skin tones. Audio: quiet room tone with soft, indistinct conversation and laughter, no music."
+host-finishes-edit,broll,Host finishes the edit,Hosts,8,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/host-finishes-edit?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: a slow, steady dolly push-in from a medium shot to a close-up across the full eight seconds. Subject: the woman from the reference image, a podcast host, finishes editing an episode on a laptop at night; she taps the trackpad one last time, leans back in her chair, exhales and smiles quietly, proud of the work. Her headphones rest around her neck. Scene: her small home studio, deep navy acoustic panels behind her, a warm amber desk lamp camera left, a soft teal LED strip glowing on a shelf, a broadcast microphone on a boom arm at the edge of frame. The laptop screen faces away from camera and only throws a soft cool glow on her face; no interface is visible. Lens: 50mm, shallow depth of field. Light: warm key from the lamp, cool screen fill, gentle teal rim. Mood: quiet satisfaction at the end of a long session. Style: photorealistic cinematic drama, natural skin tones. Audio: soft room tone, one trackpad click, a relieved breath out."
+host-sees-response,broll,Host sees the response,Hosts,8,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/host-sees-response?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: a slow, steady dolly push-in toward the woman from the reference image across the full eight seconds, ending in a close-up. Subject: the podcast host sits on a couch in daylight with a mug of coffee, scrolling her phone; her eyes widen a little and she breaks into a delighted, surprised smile, then laughs and presses the phone to her chest, as if the response to her episode is more than she hoped. The phone screen faces away from camera; no interface is visible. Scene: a bright, calm living room in the morning, plants, a warm wooden shelf, soft teal cushions, sunlight through sheer curtains. Lens: 50mm, shallow depth of field. Light: soft natural window light as key, warm bounce fill. Mood: joy and relief, her work finally reaching people. Style: photorealistic cinematic drama, natural skin tones. Audio: quiet room tone, a soft surprised laugh."
+listener-commute,broll,Listener on the train,Listeners,8,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/listener-commute?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: a slow truck right alongside a commuter seated by a train window, across the full eight seconds, with the city sliding past outside. Subject: a man in his late twenties in a navy overshirt, wireless earbuds in, watches a short vertical video on his phone, then breaks into a genuine laugh and nods, as if the host just said something he needed to hear. The phone screen faces away from camera, only a soft glow on his hand. Scene: a modern commuter train on a bright autumn morning, warm low sun flaring through the window, soft teal reflections on the glass. Lens: 35mm, shallow depth of field, background softly out of focus. Light: warm golden sunlight from the window as key, cool interior fill. Mood: a small personal moment of connection, candid and real. Style: photorealistic lifestyle documentary. Audio: the low rumble of the train and a soft laugh."
+creator-desk-still,broll,Bring a desk photo to life,Gear and studio,6,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/creator-desk-still?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Bring this photo to life. Camera: a slow, steady push-in toward the creator and the laptop over the full six seconds. The creator scrubs through an audio waveform on the trackpad and leans in slightly; the lamp light flickers very gently; the boom-arm microphone stays still. Keep the framing, light and colours of the photo. Quiet room tone and soft trackpad clicks. No readable text, no logos, no watermarks."
+creator-desk-tall,broll,"Editing at night, vertical",Gear and studio,6,vertical,Veo 3.1,https://conviapro.com/tools/video-prompts/creator-desk-tall?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Slow vertical tilt-down, over-the-shoulder shot of a podcast creator editing an episode on a laptop at a home desk at night. Warm practical lamp, cool screen glow, headphones around their neck, microphone on a boom arm, shallow depth of field, cinematic and calm. Screen content is soft and out of focus. No readable text, no logos, no watermarks."
+creator-desk-wide,broll,"Editing at night, push-in",Gear and studio,6,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/creator-desk-wide?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: a steady, clearly visible dolly push-in that travels from a wide shot to a medium over-the-shoulder shot across the full six seconds, with foreground parallax as a desk lamp slides past the left edge of frame. Subject: a podcast creator, seen from behind and to the side, editing an episode on a laptop at a home desk at night. A microphone on a boom arm reaches into frame, headphones rest on the desk. Light: one warm practical lamp, cool blue screen glow, deep shadows, a dark window behind. The laptop screen is only a soft blurred glow with no interface visible. Cinematic, calm, shallow depth of field. No readable text, no logos, no watermarks."
+listener-new-episode,broll,New episode after a run,Listeners,6,wide,Veo 3.1,https://conviapro.com/tools/video-prompts/listener-new-episode?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Camera: a slow, steady dolly push-in from a medium shot to a medium close-up across the full six seconds, ending on her face. Subject: a woman in her early thirties with a dark ponytail, in a rust-orange running jacket, stops at the edge of a park path after a morning run; her phone buzzes in her hand, she glances down, breaks into a warm, knowing smile, taps the screen once and slips in a wireless earbud, then sets off again, nodding along as the episode starts. The phone screen faces away from camera and only throws a soft glow on her hand; no interface is visible. Scene: a city park at sunrise, a tree-lined path, soft mist, low golden sun behind her, a few teal-tinted benches out of focus. Lens: 50mm, shallow depth of field, background softly blurred. Light: warm golden backlight as rim, soft cool fill from the open sky on her face. Mood: a small everyday moment, the show she loves just dropped. Style: photorealistic lifestyle documentary, natural skin tones. Audio: quiet morning birdsong, distant city hum, her steady breathing, no music."
+golden-hour,motion,Golden hour,Packages and skills,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/golden-hour?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Two clips joined by a warm light leak, a soft serif title floating over the flare. Calm, cinematic.
+
+Build it with @remotion/light-leaks.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+marker-on-paper,motion,Marker on paper,Packages and skills,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/marker-on-paper?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Editorial copy on paper stock; a hand-drawn highlight, circle, underline and strike land on the key words.
+
+Build it with @remotion/rough-notation.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+word-by-word-captions,motion,Word-by-word captions,Packages and skills,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/word-by-word-captions?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A host clip with social captions: pages of a few words, the spoken word lit in a rounded box.
+
+Build it with @remotion/captions + @remotion/rounded-text-box.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+wall-of-words,motion,Wall of words,Packages and skills,5,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/wall-of-words?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 5-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A poster stack where every line is sized to fill the width exactly, slamming in on the beat.
+
+Build it with @remotion/layout-utils (fitText).
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+letter-cascade,motion,Letter cascade,Packages and skills,5,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/letter-cascade?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 5-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: GSAP SplitText drops each letter on a stagger while DrawSVG traces a waveform under it.
+
+Build it with @remotion/gsap + gsap SplitText, DrawSVG.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+click-through,motion,Click-through,Packages and skills,5,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/click-through?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 5-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A macOS cursor glides to Publish, clicks, and the card answers with a pulse and a toast.
+
+Build it with @remotion/mac-cursors.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+living-field,motion,Living field,Packages and skills,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/living-field?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A dot grid breathing on 3D noise, the line settling in the calm centre. Ambient, premium.
+
+Build it with @remotion/noise.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+growth-line,motion,Growth line,Packages and skills,5,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/growth-line?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 5-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A listener chart draws itself, a dot riding the tip while the count climbs.
+
+Build it with @remotion/paths.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+shape-burst,motion,Shape burst,Packages and skills,5,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/shape-burst?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 5-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Stars, triangles and rings burst from the centre and resolve into a progress ring. Playful.
+
+Build it with @remotion/shapes.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+whip-pan,motion,Whip pan,Packages and skills,5,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/whip-pan?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 5-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A strip of episode cards whips past under camera motion blur and stops dead on the hero.
+
+Build it with @remotion/motion-blur.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+drift-whip-hold,motion,"Drift, whip, hold",Packages and skills,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/drift-whip-hold?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The product-reveal rhythm: a slow drift, a fast whip to the feature, then a long still hold.
+
+Build it with beat-sync-editing (product-reveal rhythm).
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+one-line-four-moods,motion,"One line, four moods",Packages and skills,5,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/one-line-four-moods?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 5-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The same line in calm, urgent, playful and premium motion, side by side.
+
+Build it with motion-art-direction (emotion to motion).
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+bold-captions,motion,Bold captions,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/bold-captions?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The talking-head Short: one to three words at a time in heavy caps, key words in colour, emoji pops and punch-ins on the beat.
+
+Build it with @remotion/captions + punch-in camera.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+podcast-audiogram,motion,Podcast audiogram,Short-form styles,8,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/podcast-audiogram?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Cover art, a live waveform driven by the real VO, and the line captioned as it's spoken. The classic podcast clip, done properly.
+
+Build it with @remotion/media-utils (visualizeAudio) + @remotion/captions.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+text-message-story,motion,Text-message story,Short-form styles,8,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/text-message-story?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A story told in chat bubbles: typing dots, bubbles popping in, a reaction, and the punchline as the last message.
+
+Build it with springs + @remotion/shapes.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+screen-recording-zoom,motion,Screen-recording zoom,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/screen-recording-zoom?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The product-demo look: a UI on a gradient wallpaper, the camera gliding in to follow the cursor and easing back out.
+
+Build it with @remotion/mac-cursors + @remotion/motion-blur.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+webcam-bubble-walkthrough,motion,Webcam bubble walkthrough,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/webcam-bubble-walkthrough?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A host in a round webcam bubble over the app while marker highlights land on what they're pointing at.
+
+Build it with @remotion/rough-notation + clip masking.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+three-things-listicle,motion,Three-things listicle,Short-form styles,8,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/three-things-listicle?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Numbered tips with a segmented progress bar at the top, a big number per tip and quick cuts between them.
+
+Build it with @remotion/transitions + @remotion/paths.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+vhs-glitch,motion,VHS glitch,Short-form styles,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/vhs-glitch?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Y2K tape: RGB split, scanlines, tracking jitter and noise-driven glitches over chunky type and footage.
+
+Build it with @remotion/noise.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+swiss-grid,motion,Swiss grid,Short-form styles,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/swiss-grid?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Editorial poster design in motion: a strict grid, red and black, rules that draw themselves, huge numerals.
+
+Build it with @remotion/paths + @remotion/layout-utils.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+scrapbook-collage,motion,Scrapbook collage,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/scrapbook-collage?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Cut-out photos, tape, stickers and scribbles slapped down in stop-motion steps. Handmade and loud.
+
+Build it with @remotion/rough-notation + @remotion/shapes.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+liquid-glass,motion,Liquid glass,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/liquid-glass?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Frosted glass cards floating over a slow aurora, light catching their edges as they turn. Calm and expensive.
+
+Build it with @remotion/noise + CSS backdrop blur.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+post-card-reveal,motion,Post card reveal,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/post-card-reveal?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A social post types itself out, likes and reposts roll up, then the card flips over to play the clip.
+
+Build it with 3D transforms + rolling counters.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+before-after,motion,Before / after,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/before-after?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A slider drags across the frame: the messy manual week on one side, the same week in Convia on the other.
+
+Build it with clip-path wipe + @remotion/mac-cursors.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+halftone-duotone,motion,Halftone duotone,Short-form styles,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/halftone-duotone?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Footage turned into a two-colour halftone print, with oversized type locked to the dots. Poster-shop energy.
+
+Build it with SVG pattern masks.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+keynote-reveal,motion,Keynote reveal,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/keynote-reveal?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The launch-event look: black stage, a product card turning in 3D under a light sweep, ""Introducing"" in thin type.
+
+Build it with 3D transforms + light sweep.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+stat-punch,motion,Stat punch,Short-form styles,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/stat-punch?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: One huge number that counts up and punches on each beat, with context lines snapping in around it.
+
+Build it with @remotion/rough-notation + counters.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+scroll-stopping-hook,motion,Scroll-stopping hook,Short-form styles,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/scroll-stopping-hook?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A pattern-interrupt open: a wrong way shown and crossed out, a hard zoom, then the right way. The first two seconds of a Short.
+
+Build it with @remotion/rough-notation + @remotion/motion-blur.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+lyric-video-type,motion,Lyric-video type,Short-form styles,8,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/lyric-video-type?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Words hit on the beat of a real music bed and fill the frame: one word, then a stack, then a wall. Type as the whole show.
+
+Build it with beat-sync-editing + fitText, on a real bed.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+guest-quote,motion,Guest quote,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/guest-quote?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The podcast staple, done cinematically: a guest still, a pull-quote lighting up word by word, name on a lower third.
+
+Build it with @remotion/captions + rough-notation.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+stacked-two-up,motion,Stacked two-up,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/stacked-two-up?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Host on top, guest below, captions on the seam between them, the active speaker's half pushing forward.
+
+Build it with clip layout + @remotion/captions.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+live-reactions,motion,Live reactions,Short-form styles,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/live-reactions?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A clip with hearts and emoji floating up the side and comments stacking in, like a live stream going well.
+
+Build it with @remotion/noise drift + springs.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+terminal,motion,Terminal,Worlds and genres,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/terminal?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A CRT terminal types `convia publish --everywhere`, platforms tick off in ASCII, the cursor blinks on a green success line.
+
+Build it with typed text + scanline glow.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+breaking-news-package,motion,Breaking news package,Worlds and genres,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/breaking-news-package?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A full broadcast kit: live bug, lower third wiping in, a ticker crawling, a stinger swipe. Played straight.
+
+Build it with @remotion/transitions + layout-utils.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+departures-board,motion,Departures board,Worlds and genres,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/departures-board?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A split-flap board flips row by row until every platform reads PUBLISHED, on time.
+
+Build it with 3D flap flips.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+zoom-through-type,motion,Zoom through type,Worlds and genres,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/zoom-through-type?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The camera dives through the counter of a letter into the next word, three times, without a cut.
+
+Build it with scale-through camera + motion blur.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+whiteboard-doodle,motion,Whiteboard doodle,Worlds and genres,8,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/whiteboard-doodle?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Hand-drawn icons and arrows draw themselves into a three-step explainer, marker squeaks implied.
+
+Build it with gsap DrawSVG + rough-notation.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+bento-grid,motion,Bento grid,Worlds and genres,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/bento-grid?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Feature tiles snap into a bento layout, each with its own tiny animation, then the whole grid breathes.
+
+Build it with springs + paths + shapes.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+neon-sign,motion,Neon sign,Worlds and genres,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/neon-sign?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Night brick wall; an ON AIR sign sputters on tube by tube, buzzes, and throws colour on the bricks.
+
+Build it with SVG glow + noise flicker.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+year-in-review,motion,Year in review,Worlds and genres,8,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/year-in-review?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Bold colour blocks, twisting shapes and one huge stat per card: your podcast year as a recap story.
+
+Build it with @remotion/shapes + transitions.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+editor-timeline,motion,Editor timeline,Worlds and genres,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/editor-timeline?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: An editing timeline as the stage: the playhead scrubs, blades cut clips out, and they fly off to their platforms.
+
+Build it with paths + springs.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+magazine-cover,motion,Magazine cover,Worlds and genres,6,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/magazine-cover?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 6-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: The episode as a glossy cover: masthead, a cover star, coverlines sliding in, a barcode and an issue date.
+
+Build it with editorial type + layout-utils.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+8-bit-level-up,motion,8-bit level up,Worlds and genres,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/8-bit-level-up?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Pixel-art HUD: a sprite collects clips like coins, the XP bar fills, LEVEL UP flashes. Stepped animation only.
+
+Build it with stepped motion on a pixel grid.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+floating-phone,motion,Floating phone,Worlds and genres,7,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/floating-phone?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 7-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A phone turns in 3D space with a clip playing on its screen, reflections sliding across the glass, UI chips orbiting.
+
+Build it with 3D transforms + clip.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+news-explainer,motion,News explainer,16:9 long-form styles,9,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/news-explainer?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: The Vox-style explainer: paper texture, cut-out photos with drop shadows, yellow highlighter, hand arrows and offset labels building an argument.
+
+Build it with rough-notation + paths, paper grain.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+documentary-open,motion,Documentary open,16:9 long-form styles,9,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/documentary-open?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: Archival stills with a slow 2.5D parallax push, letterbox, film grain, a date stamp and a quiet serif title. Patient and serious.
+
+Build it with parallax layers + @remotion/noise grain.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+talking-head-directed,motion,"Talking head, directed",16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/talking-head-directed?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: One static interview clip made to feel shot on three cameras: slow drift, punch-ins on key lines, keywords and b-roll panels landing beside the speaker.
+
+Build it with camera drift and punch-ins + captions.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+whiteboard-explainer,motion,Whiteboard explainer,16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/whiteboard-explainer?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A marker draws a full diagram live: episode in, boxes and arrows out, labels handwritten as each part appears.
+
+Build it with gsap DrawSVG + rough-notation.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+how-to-tutorial,motion,How-to tutorial,16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/how-to-tutorial?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A step-by-step lesson: chapter bar, numbered callouts on a screen, key presses shown as keycaps, the camera zooming to each step.
+
+Build it with mac-cursors + callouts + zoom camera.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+visual-podcast,motion,Visual podcast,16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/visual-podcast?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: An animated podcast frame: host and guest avatars with rings that pulse to the real voice, live captions and topic cards sliding in.
+
+Build it with media-utils visualizeAudio + captions.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+wide-audiograph,motion,Wide audiograph,16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/wide-audiograph?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: The 16:9 audiogram for YouTube: cover art with a circular spectrum, chapter markers on a scrubber, the line captioned as it's spoken.
+
+Build it with media-utils visualizeAudio + paths.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+data-story,motion,Data story,16:9 long-form styles,9,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/data-story?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: Chart journalism in motion: bars race, a line draws with annotations pinned to its turning points, the takeaway lands as a headline.
+
+Build it with @remotion/paths + rolling counters.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+flat-illustrated-world,motion,Flat illustrated world,16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/flat-illustrated-world?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A flat vector scene in the animated-explainer tradition: a little studio, a signal leaving it, and a world of listeners lighting up.
+
+Build it with @remotion/shapes + paths, original art.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+video-essay-chapter,motion,Video-essay chapter,16:9 long-form styles,8,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/video-essay-chapter?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A film-essay chapter card: a huge serif numeral, a slow zoom on a still, a thesis line fading up under grain.
+
+Build it with editorial type + grain.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+interview-with-cutaway,motion,Interview with cutaway,16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/interview-with-cutaway?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: Subject on the right third, their words set on the left, then a cutaway to b-roll while the quote carries on.
+
+Build it with @remotion/transitions + captions.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+scrolling-timeline,motion,Scrolling timeline,16:9 long-form styles,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/scrolling-timeline?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A horizontal history: the camera tracks along a dated line as photos, captions and milestones rise into place.
+
+Build it with camera track + springs.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+domino-run,arena,Domino run,Claude Opus,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/domino-run?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: One red domino tips a chain past flags (clip, captions, newsletter, article, posts) into a field of 880; the camera cranes overhead and the fallen field is the Convia mark. Oddly satisfying, real 3D.
+
+Build it with hand-rolled 3D projection to SVG + solved domino physics + click-per-hit sound.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+into-the-mic,arena,Into the mic,Claude Opus,10,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/into-the-mic?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: POV of the voice: push into a studio mic, fall through the grille into a tunnel whose rings are the host's live spectrum, the episode's clip, captions, newsletter and posts whooshing past, out into light on ""Convia.""
+
+Build it with media-utils visualizeAudio driving a 3D ring tunnel + OffthreadVideo dive + real VO.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+why-is-this-podcast-everywhere,arena,Why is this podcast everywhere?,Claude Opus,10,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/why-is-this-podcast-everywhere?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Thumb-POV feed: the same made-up show keeps coming back in a new shape every swipe (clip, quote, newsletter, article, audiogram, carousel), swipes accelerate into a blur, slam to black, then pull out to a wall of phones. A twist you feel.
+
+Build it with beat-synced swipe strip + pull-back camera + Sfx.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+liftoff,arena,Liftoff,Claude Opus,11,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/liftoff?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 11-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: Episode 48 as a rocket: mission control clears each payload, 3-2-1 on the music, ignition on the drop, a climb through cloud into black, then the fairing opens over the Earth and eleven platform satellites deploy, one ping per beat.
+
+Build it with beat grid on a real bed + noise shake/flame + parallax climb.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+drop-one-episode,arena,Drop one episode,Claude Fable,8,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/drop-one-episode?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A ball falls down a tall board and every landing is on the beat: five outputs, a booked week, then eleven balls fired into eleven platforms. Oddly satisfying, sound on.
+
+Build it with beat-sync-editing (128 BPM grid) + solved parabolas + pitched sfx.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+pov-youre-the-episode,arena,POV: you're the episode,Claude Fable,9,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/pov-youre-the-episode?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: First person, one shot: you wake up in a forgotten folder, a door of light opens, and you're pulled down a 3D tunnel through four gates into open space with every platform in orbit. Funny, then fast.
+
+Build it with CSS 3D camera + music drop on the move + sfx.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+cut,arena,Cut.,Claude Fable,8,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/cut?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 8-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: Through the viewfinder: the host signs off, STOP, and the frozen frame is scored and comes apart into the week's posts, which start playing again as they land on their days.
+
+Build it with OffthreadVideo + Freeze, one clip behind seven moving crops.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+podcast-speedrun,arena,Podcast speedrun,Claude Fable,9,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/podcast-speedrun?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: Posting an episode everywhere as a speedrun stream: splits, a live timer that counts the video's real seconds, a runner on a waveform, and a facecam reaction on cue. Arcade, tongue in cheek.
+
+Build it with speedrun-stream layout + OffthreadVideo facecam + pitched sfx.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+rewind-the-feed,arena,Rewind the feed,Claude Sonnet,11,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/rewind-the-feed?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 11-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A feed doomscrolls backward through the week on a VCR REW key, 24 posts in a blur, and the tape stops dead on one recording. PLAY: it throws everything back at the lens.
+
+Build it with SVG filter tape tearing + synchronized synth sound.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+never-trust-a-claw-machine,arena,Never trust a claw machine,Claude Sonnet,12,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/never-trust-a-claw-machine?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 12-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: An arcade claw grabs the gold EP 48 capsule, slips twice with the camera right on it, then holds and wins: the prize cracks open on the Convia mark and eleven platforms.
+
+Build it with SVG arcade world + follow camera + synthesized sound.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+one-rocket-eleven-skies,arena,"One rocket, eleven skies",Claude Sonnet,11,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/one-rocket-eleven-skies?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 11-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A rocket climbs a harbour night, breaks overhead, and sends eleven stars to eleven bursts, each lighting a platform; the last sparks gather into the Convia mark over the water. Booms, bells and crackle on the beat.
+
+Build it with canvas particles (additive) + water reflection + synthesized sound.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+please-dont-drag-this-window,arena,Please don't drag this window,Claude Sonnet,11,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/please-dont-drag-this-window?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 11-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: The old desktop gag: drag a window and it leaves a trail of copies. Here every copy is a different output of one episode, the trail turns into a drum roll, and the error dialog's answer is Yes or Yes.
+
+Build it with retro-OS UI + mac-cursors + a note per copy, synthesized sound.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+into-the-mic-haiku,arena,Into the mic,Claude Haiku,9,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/into-the-mic-haiku?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: A real mic grille pushes in, dives at the camera and blows open into a tunnel of clip cards flying past, then the Convia mark lands out of a white flash. Fast and loud.
+
+Build it with Footage push and dive + 3D depth cards + flash cut.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+one-recording-knocks-everything-over,arena,One recording knocks everything over,Claude Haiku,10,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/one-recording-knocks-everything-over?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 10-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A red Episode 48 tile tips, and the chain takes the clip, caption, post, reel, thread, newsletter and article down with it. Only the Convia tile is left standing. A click on every hit.
+
+Build it with Eased falls + sfx on each hit.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+powers-of-ten,arena,Powers of ten,Claude Haiku,9,vertical,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/powers-of-ten?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second vertical 9:16 (1080x1920, 30 fps) video in Remotion.
+
+The idea: Zoom out from one spoken word, through the clip it came from, the post it became and the week it's scheduled in, to every platform at once. Each frame sits inside the last.
+
+Build it with Nested camera zoom (four 4x glides).
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Keep key text out of the bottom 20% and away from the right edge, where the platform's buttons sit.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."
+undo,arena,Undo,Claude Haiku,9,wide,Remotion + Claude Code,https://conviapro.com/tools/video-prompts/undo?utm_source=github&utm_medium=repo&utm_campaign=video-prompt-kit,"Make a 9-second widescreen 16:9 (1920x1080, 30 fps) video in Remotion.
+
+The idea: A week of late posts piles up on one recording, then Cmd+Z runs the timeline backwards until the recording is all that's left and the Convia line lands where it started.
+
+Build it with Time-reversed timeline + sfx.
+
+- Use my show's name, brand colours and fonts. Keep all on-screen copy in one place so I can edit it. Where the idea names Convia, use my show instead.
+- Make it something people stop scrolling for and watch to the end: a world with depth, a camera that travels, sound and picture locked together, and a payoff.
+- Check each package's real API in node_modules before you use it.
+- Render stills at five or more frames and fix anything clipped, empty or unreadable before you render the video."

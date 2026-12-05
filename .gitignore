@@ -1,0 +1,10 @@
+node_modules/
+out/
+.env
+.env.*
+.DS_Store
+# Remotion's own skills are installed by `npm run setup`, not committed (see THIRD_PARTY.md).
+.claude/skills/remotion-*
+!.claude/skills/remotion-motion-graphics
+.agents/
+skills-lock.json
